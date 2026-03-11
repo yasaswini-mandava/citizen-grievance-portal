@@ -60,7 +60,7 @@ localStorage.setItem("user",JSON.stringify(user))
 
 alert("Registration Successful")
 
-window.location="login.html"
+window.location="index.html"
 
 }
 
@@ -120,7 +120,7 @@ if(welcome) welcome.innerText="Welcome back, "+user.name
 function logoutUser(){
 
 localStorage.removeItem("user")
-window.location="login.html"
+window.location="index.html"
 
 }
 
@@ -222,7 +222,7 @@ if(complaints.length===0){
 
 container.innerHTML="<p>No complaints found</p>"
 return
-filterComplaints()
+
 }
 
 complaints.forEach((c,index)=>{
